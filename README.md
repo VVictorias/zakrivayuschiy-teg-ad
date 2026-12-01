@@ -5,3 +5,5 @@
 Для локального просмотра запустите в папке проекта `python3 -m http.server 8795 --bind 127.0.0.1` и откройте <http://127.0.0.1:8795/>.
 
 Учебный репозиторий: <https://github.com/VVictorias/zakrivayuschiy-teg-ad>.
+
+Сайт на GitHub Pages: <https://vvictorias.github.io/zakrivayuschiy-teg-ad/>.
